@@ -1,0 +1,26 @@
+env: test
+server:
+  port: "8081"
+log:
+  level: info
+  format: text
+db:
+  enabled: false
+  driver: postgres
+  host: 127.0.0.1
+  port: "5432"
+  user: app
+  password: secret
+  name: app_test
+  sslmode: disable
+  maxOpenConns: 10
+  maxIdleConns: 5
+  connMaxLifetimeSec: 300
+redis:
+  enabled: false
+  host: 127.0.0.1
+  port: "6379"
+  db: 1
+  password: ""
+  poolSize: 10
+  dialTimeoutSec: 5

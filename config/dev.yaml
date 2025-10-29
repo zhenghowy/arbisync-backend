@@ -1,0 +1,26 @@
+env: dev
+server:
+  port: "8080"
+log:
+  level: debug
+  format: text
+db:
+  enabled: true
+  driver: mysql
+  host: 127.0.0.1
+  port: "3306"
+  user: app
+  password: secret
+  name: app_dev
+  sslmode: disable
+  maxOpenConns: 10
+  maxIdleConns: 5
+  connMaxLifetimeSec: 300
+redis:
+  enabled: true
+  host: 127.0.0.1
+  port: "6379"
+  db: 0
+  password: secret
+  poolSize: 10
+  dialTimeoutSec: 5

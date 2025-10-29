@@ -1,0 +1,26 @@
+env: prod
+server:
+  port: "8080"
+log:
+  level: warn
+  format: json
+db:
+  enabled: false
+  driver: postgres
+  host: db.example.com
+  port: "5432"
+  user: app
+  password: secret
+  name: app_prod
+  sslmode: require
+  maxOpenConns: 50
+  maxIdleConns: 25
+  connMaxLifetimeSec: 600
+redis:
+  enabled: false
+  host: redis.example.com
+  port: "6379"
+  db: 0
+  password: secret
+  poolSize: 50
+  dialTimeoutSec: 5
