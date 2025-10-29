@@ -4,7 +4,7 @@ import (
 	"log/slog"
 	"os"
 
-	"github.com/zhenghowy/arbisync-backend/internal/config"
+	"github.com/zhenghowy/arbitrage-backend/internal/config"
 )
 
 func New(cfg config.LogConfig) *slog.Logger {

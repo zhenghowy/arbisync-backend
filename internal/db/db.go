@@ -10,7 +10,7 @@ import (
 	_ "github.com/go-sql-driver/mysql"
 	_ "github.com/lib/pq"
 
-	"github.com/zhenghowy/arbisync-backend/internal/config"
+	"github.com/zhenghowy/arbitrage-backend/internal/config"
 )
 
 func normalizeDriver(name string) string {

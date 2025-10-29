@@ -39,6 +39,7 @@ type RedisConfig struct {
 	Password         string `mapstructure:"password"`
 	PoolSize         int    `mapstructure:"poolSize"`
 	DialTimeoutSec   int    `mapstructure:"dialTimeoutSec"`
+	Prefix           string `mapstructure:"prefix"`
 }
 
 type Config struct {

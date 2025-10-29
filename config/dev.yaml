@@ -7,20 +7,21 @@ log:
 db:
   enabled: true
   driver: mysql
-  host: 127.0.0.1
+  host: 192.168.8.160
   port: "3306"
-  user: app
-  password: secret
-  name: app_dev
+  user: arbitrage
+  password: arbitragepwd
+  name: arbitrage-backend
   sslmode: disable
   maxOpenConns: 10
   maxIdleConns: 5
   connMaxLifetimeSec: 300
 redis:
-  enabled: true
-  host: 127.0.0.1
-  port: "6379"
-  db: 0
-  password: secret
-  poolSize: 10
-  dialTimeoutSec: 5
+  enabled: true                 # 是否启用 Redis；true 启用，false 禁用
+  host: 192.168.8.160           # Redis 服务主机地址（IP 或域名）
+  port: "6379"                  # Redis 端口号；可以是字符串或数字，常用6379
+  db: 0                          # 使用的 Redis 数据库编号，默认0
+  password: ""                   # Redis 密码；如需要请设置，生产环境建议避免留空
+  poolSize: 10                   # 连接池大小，控制并发的 Redis 连接数
+  dialTimeoutSec: 5              # 与 Redis 建立连接的超时（秒）
+  prefix: arbitrage_              # 键前缀，用于命名空间化，避免不同模块的键冲突

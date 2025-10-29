@@ -9,11 +9,11 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/zhenghowy/arbisync-backend/internal/config"
-	"github.com/zhenghowy/arbisync-backend/internal/db"
-	"github.com/zhenghowy/arbisync-backend/internal/logging"
-	"github.com/zhenghowy/arbisync-backend/internal/redis"
-	"github.com/zhenghowy/arbisync-backend/internal/server"
+	"github.com/zhenghowy/arbitrage-backend/internal/config"
+	"github.com/zhenghowy/arbitrage-backend/internal/db"
+	"github.com/zhenghowy/arbitrage-backend/internal/logging"
+	"github.com/zhenghowy/arbitrage-backend/internal/redis"
+	"github.com/zhenghowy/arbitrage-backend/internal/server"
 )
 
 func main() {
@@ -51,8 +51,7 @@ func main() {
 	var redisClose func()
 	var redisPing func(ctx context.Context) error
 	if cfg.Redis.Enabled {
--		if rc, err := redisx.Open(cfg.Redis); err != nil {
-+		if rc, err := redis.Open(cfg.Redis); err != nil {
+		if rc, err := redis.Open(cfg.Redis); err != nil {
 			logger.Error("redis connect failed", "error", err)
 		} else if rc != nil {
 			logger.Info("redis connected")

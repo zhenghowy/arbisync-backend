@@ -1,4 +1,4 @@
-# arbisync-backend
+# arbitrage-backend
 
 本仓库用于后台/交易员 后端接口
 

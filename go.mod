@@ -1,4 +1,4 @@
-module github.com/zhenghowy/arbisync-backend
+module github.com/zhenghowy/arbitrage-backend
 
 go 1.23.2
 
